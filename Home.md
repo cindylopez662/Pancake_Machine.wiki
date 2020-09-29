@@ -1,0 +1,2 @@
+Welcome to the Pancake_Machine wiki!
+This is one of my first python codes. In this code, the machine depends on a recipe I personally use. Just type in the amount of ingredients you have on hand and you'll be able to determine the number of pancakes you can make! My current issue with this project is the overload of information the user has to handle to navigate through it. 
